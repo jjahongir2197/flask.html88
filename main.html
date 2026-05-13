@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blog Categories</title>
+</head>
+<body>
+
+    <h1>Blog</h1>
+
+    <form method="POST">
+
+        <input name="title" placeholder="Title">
+        <input name="category" placeholder="Category">
+
+        <button>Add</button>
+
+    </form>
+
+    <hr>
+
+    <a href="/">All</a> |
+    <a href="/filter/tech">Tech</a> |
+    <a href="/filter/life">Life</a>
+
+    <hr>
+
+    {% for p in posts %}
+
+        <h3>{{ p.title }}</h3>
+        <p>{{ p.category }}</p>
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
